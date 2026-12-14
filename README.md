@@ -12,9 +12,6 @@ I built the pipeline that handles social media events for 500+ creators. Backgro
 **Satev Engineering Group · QR payments**  
 I connected mobile payments to vending machines through a Spring Boot service handling 5,000+ transactions a month. I designed the service to recognize retries so a repeated request wouldn’t charge a customer twice.
 
-**[Adewabet](https://adewabet.com/) · Account and payment tools**  
-I built both sides of the payment history. Customers can track deposits and withdrawals on their phones, and staff can look up the same transactions in a review dashboard.
-
 ## Tools I use
 
 | Area | Technologies |
